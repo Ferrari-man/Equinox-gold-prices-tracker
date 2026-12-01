@@ -1,0 +1,116 @@
+:root {
+  --bg: #f2f0e9;
+  --surface: #fbfaf6;
+  --text: #171813;
+  --muted: #7b7d73;
+  --line: #ddddd4;
+  --gold: #c79b35;
+  --gold-light: #dec478;
+  --positive: #4f7761;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 82% 0%, rgba(199,155,53,.10), transparent 22rem),
+    var(--bg);
+  font-family: "DM Sans", sans-serif;
+  transition: background .25s, color .25s;
+}
+
+button, a { font: inherit; }
+button { cursor: pointer; }
+
+.shell { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
+
+.topbar {
+  height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+}
+
+.brand { display: flex; align-items: center; gap: 11px; color: inherit; text-decoration: none; font: 700 17px "Manrope", sans-serif; }
+.brand-mark { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; background: var(--text); color: var(--bg); font-size: 12px; letter-spacing: -1px; }
+.nav-actions { display: flex; align-items: center; gap: 20px; }
+.market-status { color: var(--muted); font-size: 13px; }
+.market-status i { display: inline-block; width: 7px; height: 7px; margin-right: 7px; border-radius: 50%; background: #6f967d; box-shadow: 0 0 0 4px rgba(111,150,125,.10); }
+.icon-button { width: 40px; height: 40px; border: 1px solid var(--line); border-radius: 50%; background: transparent; color: var(--text); display: grid; place-items: center; }
+.icon-button svg { width: 17px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+
+.hero { min-height: 260px; display: grid; grid-template-columns: 1fr 430px; align-items: center; gap: 40px; }
+.eyebrow, .card-kicker { margin: 0 0 10px; color: var(--muted); font-size: 11px; font-weight: 700; letter-spacing: 2px; }
+.hero h1 { margin: 0; font: 700 clamp(52px, 7vw, 82px)/.88 "Manrope", sans-serif; letter-spacing: -5px; }
+.hero h1 span { color: var(--gold); }
+
+.live-card { align-self: end; margin-bottom: 38px; padding: 22px 24px 16px; background: var(--text); color: var(--surface); border-radius: 16px; box-shadow: 0 18px 40px rgba(29,29,23,.12); }
+.live-card-top { display: flex; justify-content: space-between; align-items: flex-start; }
+.live-label { color: #aaaC9f; font-size: 10px; letter-spacing: 1.5px; }
+.price { margin-top: 5px; font: 700 43px "Manrope", sans-serif; letter-spacing: -2px; }
+.price small { margin-left: 7px; color: #b7b8ae; font-size: 13px; letter-spacing: 0; }
+.change { margin-top: 2px; padding: 7px 9px; border-radius: 7px; font-size: 12px; font-weight: 700; }
+.change.positive { color: #a8cbb2; background: rgba(130,176,145,.12); }
+.change.negative { color: #e2a5a0; background: rgba(201,123,115,.12); }
+.updated { margin-top: 15px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,.09); color: #92958a; font-size: 11px; }
+
+.dashboard { display: grid; grid-template-columns: 1fr 310px; gap: 18px; }
+.chart-card, .rates-card { background: var(--surface); border: 1px solid rgba(30,31,26,.06); border-radius: 18px; box-shadow: 0 10px 35px rgba(48,48,38,.04); }
+.chart-card { padding: 24px 24px 14px; }
+.rates-card { padding: 24px 20px 12px; }
+.card-header { height: 58px; display: flex; justify-content: space-between; align-items: flex-start; }
+.card-header h2 { margin: 0; font: 700 18px "Manrope", sans-serif; }
+.card-kicker { margin-bottom: 5px; }
+.range-tabs { display: flex; gap: 2px; padding: 3px; background: var(--bg); border-radius: 9px; }
+.range-tabs button { min-width: 44px; height: 31px; border: 0; border-radius: 7px; background: transparent; color: var(--muted); font-size: 11px; font-weight: 700; }
+.range-tabs button.active { background: var(--surface); color: var(--text); box-shadow: 0 2px 8px rgba(30,30,20,.07); }
+.chart-wrap { height: 265px; }
+.unit { color: var(--muted); font-size: 10px; }
+.rate-list { display: grid; }
+.rate-row { width: 100%; height: 54px; display: flex; align-items: center; justify-content: space-between; border: 0; border-bottom: 1px solid var(--line); background: transparent; color: var(--text); }
+.rate-row:last-child { border-bottom: 0; }
+.rate-row.active { margin: 0 -8px; width: calc(100% + 16px); padding: 0 8px; border-radius: 9px; background: rgba(199,155,53,.08); border-bottom-color: transparent; }
+.purity { display: flex; align-items: center; gap: 10px; }
+.purity b { font-size: 14px; }
+.rate-row strong { font: 700 16px "Manrope", sans-serif; }
+.dot { width: 8px; height: 8px; border-radius: 50%; }
+.gold24 { background: #d7ad48; } .gold22 { background: #cba75c; } .gold21 { background: #bf9b50; } .gold18 { background: #a78d57; } .gold14 { background: #918765; }
+
+footer { height: 72px; display: flex; align-items: center; justify-content: space-between; color: var(--muted); font-size: 11px; }
+footer span { color: var(--text); font-weight: 700; }
+
+body.dark { --bg: #171815; --surface: #20211d; --text: #eeeee7; --muted: #97998f; --line: #34362f; background: radial-gradient(circle at 82% 0%, rgba(199,155,53,.08), transparent 22rem), var(--bg); }
+body.dark .brand-mark { background: var(--gold); color: #171815; }
+body.dark .live-card { background: #0f100e; }
+body.dark .icon-button { color: var(--text); }
+
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr 330px; }
+  .dashboard { grid-template-columns: 1fr; }
+  .rates-card { order: -1; }
+  .rate-list { grid-template-columns: repeat(4, 1fr); }
+  .rate-row, .rate-row.active { width: auto; margin: 0; border-bottom: 0; border-right: 1px solid var(--line); padding: 0 10px; }
+  .rate-row:last-child { border-right: 0; }
+}
+
+@media (max-width: 650px) {
+  .shell { width: min(100% - 28px, 1180px); }
+  .topbar { height: 72px; }
+  .market-status { display: none; }
+  .hero { grid-template-columns: 1fr; gap: 22px; padding: 38px 0 24px; }
+  .hero h1 { font-size: 58px; }
+  .live-card { width: 100%; margin: 0; }
+  .dashboard { gap: 12px; }
+  .chart-card { padding: 18px 14px 10px; }
+  .card-header { height: 64px; }
+  .range-tabs button { min-width: 37px; }
+  .chart-wrap { height: 240px; }
+  .rate-list { grid-template-columns: repeat(2, 1fr); }
+  .rate-row:nth-child(2) { border-right: 0; }
+  .rates-card { padding: 18px 14px 10px; }
+  footer { height: 60px; }
+}

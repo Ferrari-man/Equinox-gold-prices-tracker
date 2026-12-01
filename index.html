@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#11120f" />
+  <title>EQUINOX Tracker — Gold Prices Egypt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <nav class="topbar">
+      <a class="brand" href="#" aria-label="EQUINOX Tracker home">
+        <span class="brand-mark">EQ</span>
+        <span>EQUINOX Tracker</span>
+      </a>
+      <div class="nav-actions">
+        <span class="market-status"><i></i> Loading source data</span>
+        <button class="icon-button" id="themeToggle" aria-label="Toggle theme">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.64 5.64l1.42 1.42M16.94 16.94l1.42 1.42M18.36 5.64l-1.42 1.42M7.06 16.94l-1.42 1.42M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/></svg>
+        </button>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div>
+        <p class="eyebrow">EGYPT GOLD MARKET</p>
+        <h1>Gold price<br /><span>today</span></h1>
+      </div>
+      <div class="live-card">
+        <div class="live-card-top">
+          <div>
+            <span class="live-label">24K GOLD · GRAM</span>
+            <div class="price"><span id="currentPrice">—</span><small>EGP</small></div>
+          </div>
+          <div class="change positive" id="priceChange">Live</div>
+        </div>
+        <div class="updated">Updated <span id="updatedTime">waiting for source data</span></div>
+      </div>
+    </section>
+
+    <section class="dashboard">
+      <article class="chart-card">
+        <header class="card-header">
+          <div>
+            <p class="card-kicker">PRICE HISTORY</p>
+            <h2 id="chartTitle">24 Karat</h2>
+          </div>
+          <div class="range-tabs" aria-label="Chart range">
+            <button data-range="7">1W</button>
+            <button class="active" data-range="30">1M</button>
+            <button data-range="90">3M</button>
+            <button data-range="365">1Y</button>
+          </div>
+        </header>
+        <div class="chart-wrap"><canvas id="goldChart"></canvas></div>
+      </article>
+
+      <aside class="rates-card">
+        <header class="card-header">
+          <div>
+            <p class="card-kicker">QUICK RATES</p>
+            <h2>Live prices</h2>
+          </div>
+          <span class="unit">EGP / gram</span>
+        </header>
+        <div class="rate-list" id="rateList">
+          <button class="rate-row active" data-purity="24">
+            <span class="purity"><i class="dot gold24"></i><b>24K</b></span><strong>—</strong>
+          </button>
+          <button class="rate-row" data-purity="22">
+            <span class="purity"><i class="dot gold22"></i><b>22K</b></span><strong>—</strong>
+          </button>
+          <button class="rate-row" data-purity="21">
+            <span class="purity"><i class="dot gold21"></i><b>21K</b></span><strong>—</strong>
+          </button>
+          <button class="rate-row" data-purity="18">
+            <span class="purity"><i class="dot gold18"></i><b>18K</b></span><strong>—</strong>
+          </button>
+          <button class="rate-row" data-purity="14">
+            <span class="purity"><i class="dot gold14"></i><b>14K</b></span><strong>—</strong>
+          </button>
+        </div>
+      </aside>
+    </section>
+
+    <footer>
+      <p>Source: iSagha via gold-price-api · Indicative prices may vary</p>
+      <p><span>EGP</span> / <span>1 gram</span></p>
+    </footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
