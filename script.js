@@ -48,7 +48,7 @@ const chart = new Chart(document.getElementById("goldChart"), {
 });
 
 function loadHistory() {
-  try { return JSON.parse(localStorage.getItem("andrew-gold-history") || "{}"); }
+  try { return JSON.parse(localStorage.getItem("equinox-gold-history") || "{}"); }
   catch { return {}; }
 }
 
@@ -61,7 +61,7 @@ function saveSnapshot(data) {
   for (const date of Object.keys(history)) {
     if (new Date(date) < cutoff) delete history[date];
   }
-  localStorage.setItem("andrew-gold-history", JSON.stringify(history));
+  localStorage.setItem("equinox-gold-history", JSON.stringify(history));
 }
 
 function updateChart() {
