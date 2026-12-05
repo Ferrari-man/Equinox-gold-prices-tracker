@@ -85,7 +85,10 @@ footer span { color: var(--text); font-weight: 700; }
 
 body.dark { --bg: #171815; --surface: #20211d; --text: #eeeee7; --muted: #97998f; --line: #34362f; background: radial-gradient(circle at 82% 0%, rgba(199,155,53,.08), transparent 22rem), var(--bg); }
 body.dark .brand-mark { background: var(--gold); color: #171815; }
-body.dark .live-card { background: #0f100e; }
+body.dark .live-card { background: #0f100e; color: #f5f5ef; }
+body.dark .live-card .live-label { color: #c5c7bd; }
+body.dark .live-card .price small { color: #d1d2c8; }
+body.dark .live-card .updated { color: #c3c5ba; }
 body.dark .icon-button { color: var(--text); }
 
 @media (max-width: 900px) {

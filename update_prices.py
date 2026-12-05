@@ -28,22 +28,14 @@ def fetch_prices():
     page_text = BeautifulSoup(response.content, "html.parser").get_text(" ", strip=True)
     prices = {}
 
-    for name, pattern in PATTERNS.items():
-        match = re.search(pattern, page_text)
-        if not match:
-            continue
-
-        remaining_text = page_text[match.end():]
-        for number_match in re.finditer(r"([\d,]+(?:\.\d+)?)", remaining_text):
-            raw = number_match.group(1).replace(",", "")
-            try:
-                price = float(raw)
-            except ValueError:
-                continue
-
-            if price > 100:
-                prices[name] = {"price": price, "currency": "EGP"}
-                break
+    for name, karat_pattern in PATTERNS.items():
+        karat = re.search(r"(\d+)", karat_pattern).group(1)
+        sell_match = re.search(
+            rf"(?:^|\s)عيار\s*{karat}\s+([\d,]+(?:\.\d+)?)\s*ج\.م",
+            page_text,
+        )
+        if sell_match:
+            prices[name] = {"price": float(sell_match.group(1).replace(",", "")), "currency": "EGP"}
 
     return prices
 

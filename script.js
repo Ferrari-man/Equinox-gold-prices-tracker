@@ -85,6 +85,7 @@ function updateChart() {
   const current = rates[activePurity];
   document.getElementById("currentPrice").textContent = Number.isFinite(current) ? current.toLocaleString("en-US") : "—";
   document.getElementById("chartTitle").textContent = `${activePurity} Karat`;
+  document.querySelector(".live-label").textContent = `${activePurity}K GOLD · GRAM`;
 
   const previous = values.length > 1 ? values[values.length - 2] : null;
   const changeEl = document.getElementById("priceChange");
