@@ -1,26 +1,26 @@
 {
   "success": true,
-  "timestamp": "2026-12-27T05:23:48+00:00",
+  "timestamp": "2026-12-28T05:52:52+00:00",
   "source": "https://market.isagha.com/prices",
   "data": {
     "24_karat": {
-      "price": 6434.25,
+      "price": 6428.5,
       "currency": "EGP"
     },
     "22_karat": {
-      "price": 5898.0,
+      "price": 5892.75,
       "currency": "EGP"
     },
     "21_karat": {
-      "price": 5630.0,
+      "price": 5625.0,
       "currency": "EGP"
     },
     "18_karat": {
-      "price": 4825.75,
+      "price": 4821.5,
       "currency": "EGP"
     },
     "14_karat": {
-      "price": 3753.25,
+      "price": 3750.0,
       "currency": "EGP"
     }
   },
@@ -723,6 +723,32 @@
         },
         "14_karat": {
           "price": 3753.25,
+          "currency": "EGP"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-28T05:52:52+00:00",
+      "date": "2026-12-28",
+      "data": {
+        "24_karat": {
+          "price": 6428.5,
+          "currency": "EGP"
+        },
+        "22_karat": {
+          "price": 5892.75,
+          "currency": "EGP"
+        },
+        "21_karat": {
+          "price": 5625.0,
+          "currency": "EGP"
+        },
+        "18_karat": {
+          "price": 4821.5,
+          "currency": "EGP"
+        },
+        "14_karat": {
+          "price": 3750.0,
           "currency": "EGP"
         }
       }
