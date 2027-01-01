@@ -1,6 +1,6 @@
 {
   "success": true,
-  "timestamp": "2027-01-01T06:02:45+00:00",
+  "timestamp": "2027-01-01T06:24:34+00:00",
   "source": "https://market.isagha.com/prices",
   "data": {
     "24_karat": {
@@ -832,7 +832,7 @@
       }
     },
     {
-      "timestamp": "2027-01-01T06:02:45+00:00",
+      "timestamp": "2027-01-01T06:24:34+00:00",
       "date": "2027-01-01",
       "data": {
         "24_karat": {
